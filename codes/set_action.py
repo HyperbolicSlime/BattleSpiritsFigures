@@ -75,9 +75,9 @@ class Actions:
 class AddActionData:
     def __init__(self, frame:it.Frame, key_switch:str):
         self.frame = it.Frame(frame)
-        self.entry_key = it.Entry(self.frame,width=it.width.short)
-        self.entry_1 = it.Entry(self.frame,width=it.width.short)
-        self.entry_2 = it.Entry(self.frame,width=it.width.short)
+        self.entry_key = it.Entry(self.frame,width=it.width.short, label='key')
+        self.entry_1 = it.Entry(self.frame,width=it.width.short, label='1')
+        self.entry_2 = it.Entry(self.frame,width=it.width.short, label='2')
         button = it.Button(self.frame, label='追加', command=self.save)
         self.key_switch = key_switch
     def save(self):
